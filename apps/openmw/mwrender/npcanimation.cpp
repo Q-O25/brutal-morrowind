@@ -1655,6 +1655,7 @@ namespace MWRender
                 loadArrowMount();
             }
             loadAdditionalAnimations(VFS::Path::NormalizedView("meshes/brutal_fp_thrown.nif"), smodel);
+            loadAdditionalAnimations(VFS::Path::NormalizedView("meshes/brutal_fp_spell.nif"), smodel);
         }
         else if (brutalPlayerArms && mViewmodelSet == BrutalViewmodel_Crossbow)
         {
