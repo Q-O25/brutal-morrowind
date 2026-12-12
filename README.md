@@ -151,3 +151,4 @@ It is built on OpenMW (see `AUTHORS.md`) and uses code and libraries from the pr
 
 Morrowind is a trademark of Bethesda Softworks. Dark Messiah of Might and Magic is a trademark of
 Ubisoft. Brutal Morrowind is not affiliated with either.
+
